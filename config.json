@@ -1,0 +1,11 @@
+{
+  "feed_url": "https://status.openai.com/feed.atom",
+  "state_file": "feed_state.json",
+  "data_file": "feed_data.json",
+  "updates_file": "feed_updates.json",
+  "polling_interval_seconds": 30,
+  "request_timeout": 10,
+  "table_title_max_length": 50,
+  "table_updated_max_length": 19,
+  "table_summary_max_length": 40
+}

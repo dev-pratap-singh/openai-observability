@@ -1,0 +1,497 @@
+{
+  "feed_updated": "2026-02-20T15:43:38.631Z",
+  "last_saved": "2026-02-20T15:44:04.881658+00:00",
+  "total_entries": 61,
+  "new_entries_count": 61,
+  "updated_entries_count": 0,
+  "data": [
+    {
+      "title": "Sora 2 Degraded Performance",
+      "id": "https://status.openai.com//incidents/01KHRP7P1JF885BYA8SDWBDBR1",
+      "updated": "2026-02-18T16:40:22.657Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Video generation (Operational)</li>\n          </ul>",
+      "affected_products": "Video generation",
+      "link": "https://status.openai.com//incidents/01KHRP7P1JF885BYA8SDWBDBR1"
+    },
+    {
+      "title": "Shopping Research Feature Down",
+      "id": "https://status.openai.com//incidents/01KHM3D6HBAX95H7V8MXHNKDK6",
+      "updated": "2026-02-16T21:12:32.734Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Search (Operational)</li>\n          </ul>",
+      "affected_products": "Search",
+      "link": "https://status.openai.com//incidents/01KHM3D6HBAX95H7V8MXHNKDK6"
+    },
+    {
+      "title": "Increased error rates on Codex Cloud",
+      "id": "https://status.openai.com//incidents/01KHKQWHXEF4WJY8WGX24RA07R",
+      "updated": "2026-02-16T17:47:39.790Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Codex (Operational)</li>\n          </ul>",
+      "affected_products": "Codex",
+      "link": "https://status.openai.com//incidents/01KHKQWHXEF4WJY8WGX24RA07R"
+    },
+    {
+      "title": "Delays in Support Email Processing",
+      "id": "https://status.openai.com//incidents/01KHENBA61A9PJHE092HXW60RA",
+      "updated": "2026-02-14T20:44:09.781Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.",
+      "affected_products": "N/A",
+      "link": "https://status.openai.com//incidents/01KHENBA61A9PJHE092HXW60RA"
+    },
+    {
+      "title": "High errors with image generation",
+      "id": "https://status.openai.com//incidents/01KHB0X2GYKJEW6WV3G1SFYPCE",
+      "updated": "2026-02-14T04:24:08.933Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Images (Operational)</li>\n<li>Image Generation (Operational)</li>\n          </ul>",
+      "affected_products": "Images, Image Generation",
+      "link": "https://status.openai.com//incidents/01KHB0X2GYKJEW6WV3G1SFYPCE"
+    },
+    {
+      "title": "ChatGPT Conversation Issues",
+      "id": "https://status.openai.com//incidents/01KH9WCWZ41K9ST9FGB1V15DFC",
+      "updated": "2026-02-12T21:56:32.443Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Conversations (Operational)</li>\n          </ul>",
+      "affected_products": "Conversations",
+      "link": "https://status.openai.com//incidents/01KH9WCWZ41K9ST9FGB1V15DFC"
+    },
+    {
+      "title": "high error rate in text-embedding-3-small",
+      "id": "https://status.openai.com//incidents/01KH94NGSXNH9H4WBPXB3RFZWX",
+      "updated": "2026-02-12T17:52:34.852Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Embeddings (Operational)</li>\n          </ul>",
+      "affected_products": "Embeddings",
+      "link": "https://status.openai.com//incidents/01KH94NGSXNH9H4WBPXB3RFZWX"
+    },
+    {
+      "title": "Some users may experience issues starting conversations in ChatGPT",
+      "id": "https://status.openai.com//incidents/01KH6RJWMT97BTHSBKA6M8Q0RY",
+      "updated": "2026-02-12T16:59:17.149Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Conversations (Operational)</li>\n          </ul>",
+      "affected_products": "Conversations",
+      "link": "https://status.openai.com//incidents/01KH6RJWMT97BTHSBKA6M8Q0RY"
+    },
+    {
+      "title": "Increased login errors for ChatGPT",
+      "id": "https://status.openai.com//incidents/01KH4VF39Y6NSS91NZYH848EA5",
+      "updated": "2026-02-11T00:41:00.325Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Login (Operational)</li>\n          </ul>",
+      "affected_products": "Login",
+      "link": "https://status.openai.com//incidents/01KH4VF39Y6NSS91NZYH848EA5"
+    },
+    {
+      "title": "Increased error rates for ChatGPT Go",
+      "id": "https://status.openai.com//incidents/01KH4JT5918MVR5R63YPB50APM",
+      "updated": "2026-02-10T20:57:50.566Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Conversations (Operational)</li>\n          </ul>",
+      "affected_products": "Conversations",
+      "link": "https://status.openai.com//incidents/01KH4JT5918MVR5R63YPB50APM"
+    },
+    {
+      "title": "GPT 5.2 Elevated Error Rates",
+      "id": "https://status.openai.com//incidents/01KH472QRYMZASAAXB8CE74QBY",
+      "updated": "2026-02-10T19:29:41.826Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Conversations (Operational)</li>\n          </ul>",
+      "affected_products": "Conversations",
+      "link": "https://status.openai.com//incidents/01KH472QRYMZASAAXB8CE74QBY"
+    },
+    {
+      "title": "Codex Cloud issues due to Github Dependencies",
+      "id": "https://status.openai.com//incidents/01KH1KTV2VBD62R0MRZFJ13XNE",
+      "updated": "2026-02-09T20:23:04.186Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Codex (Operational)</li>\n          </ul>",
+      "affected_products": "Codex",
+      "link": "https://status.openai.com//incidents/01KH1KTV2VBD62R0MRZFJ13XNE"
+    },
+    {
+      "title": "Some ChatGPT users may be experiencing issues with loading conversations",
+      "id": "https://status.openai.com//incidents/01KGVN79RRX11YCQZ52C68ZT1N",
+      "updated": "2026-02-07T09:11:19.582Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Conversations (Operational)</li>\n          </ul>",
+      "affected_products": "Conversations",
+      "link": "https://status.openai.com//incidents/01KGVN79RRX11YCQZ52C68ZT1N"
+    },
+    {
+      "title": "Increased ChatGPT errors for some users",
+      "id": "https://status.openai.com//incidents/01KGNJACX0T5CYY1YWS8RNW6S6",
+      "updated": "2026-02-05T00:48:56.762Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>File uploads (Operational)</li>\n<li>Search (Operational)</li>\n<li>Compliance API (Operational)</li>\n<li>GPTs (Operational)</li>\n<li>Deep Research (Operational)</li>\n<li>Codex (Operational)</li>\n<li>Connectors/Apps (Operational)</li>\n<li>Voice mode (Operational)</li>\n<li>Conversations (Operational)</li>\n<li>Image Generation (Operational)</li>\n<li>Agent (Operational)</li>\n<li>ChatGPT Atlas (Operational)</li>\n<li>Login (Operational)</li>\n          </ul>",
+      "affected_products": "File uploads, Search, Compliance API, GPTs, Deep Research, Codex, Connectors/Apps, Voice mode, Conversations, Image Generation, Agent, ChatGPT Atlas, Login",
+      "link": "https://status.openai.com//incidents/01KGNJACX0T5CYY1YWS8RNW6S6"
+    },
+    {
+      "title": "ChatGPT Availability Impacted",
+      "id": "https://status.openai.com//incidents/01KGMVV926ZSCD1MSDBS07AWYA",
+      "updated": "2026-02-04T21:04:35.870Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Image Generation (Operational)</li>\n<li>GPTs (Operational)</li>\n<li>Agent (Operational)</li>\n<li>Deep Research (Operational)</li>\n<li>ChatGPT Atlas (Operational)</li>\n<li>Voice mode (Operational)</li>\n<li>Search (Operational)</li>\n<li>Compliance API (Operational)</li>\n<li>Codex (Operational)</li>\n<li>Connectors/Apps (Operational)</li>\n<li>Login (Operational)</li>\n<li>File uploads (Operational)</li>\n<li>Conversations (Operational)</li>\n          </ul>",
+      "affected_products": "Image Generation, GPTs, Agent, Deep Research, ChatGPT Atlas, Voice mode, Search, Compliance API, Codex, Connectors/Apps, Login, File uploads, Conversations",
+      "link": "https://status.openai.com//incidents/01KGMVV926ZSCD1MSDBS07AWYA"
+    },
+    {
+      "title": "Custom GPT updates are failing for users",
+      "id": "https://status.openai.com//incidents/01KGMAYN6EHDVR9KB1CQJP4EGR",
+      "updated": "2026-02-04T14:51:53.508Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>GPTs (Operational)</li>\n          </ul>",
+      "affected_products": "GPTs",
+      "link": "https://status.openai.com//incidents/01KGMAYN6EHDVR9KB1CQJP4EGR"
+    },
+    {
+      "title": "Some users may experience issues loading or starting conversations",
+      "id": "https://status.openai.com//incidents/01KGK3YJB8CPX0TJY924H02TZW",
+      "updated": "2026-02-04T03:46:42.761Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Conversations (Operational)</li>\n          </ul>",
+      "affected_products": "Conversations",
+      "link": "https://status.openai.com//incidents/01KGK3YJB8CPX0TJY924H02TZW"
+    },
+    {
+      "title": "Elevated error rates for finetuning jobs",
+      "id": "https://status.openai.com//incidents/01KGJMMMDDYD8RYNEVFNVYG99F",
+      "updated": "2026-02-03T23:32:01.587Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Fine-tuning (Operational)</li>\n          </ul>",
+      "affected_products": "Fine-tuning",
+      "link": "https://status.openai.com//incidents/01KGJMMMDDYD8RYNEVFNVYG99F"
+    },
+    {
+      "title": "Elevated error rates for ChatGPT and Platform users",
+      "id": "https://status.openai.com//incidents/01KGJK9Q6PDB3C3VX6MPCY6106",
+      "updated": "2026-02-03T22:14:03.218Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Connectors/Apps (Operational)</li>\n<li>ChatGPT Atlas (Operational)</li>\n<li>Login (Operational)</li>\n<li>File uploads (Operational)</li>\n<li>Voice mode (Operational)</li>\n<li>Search (Operational)</li>\n<li>Conversations (Operational)</li>\n<li>GPTs (Operational)</li>\n<li>Deep Research (Operational)</li>\n<li>Codex (Operational)</li>\n<li>Compliance API (Operational)</li>\n<li>Image Generation (Operational)</li>\n<li>Agent (Operational)</li>\n<li>Login (Operational)</li>\n          </ul>",
+      "affected_products": "Connectors/Apps, ChatGPT Atlas, Login, File uploads, Voice mode, Search, Conversations, GPTs, Deep Research, Codex, Compliance API, Image Generation, Agent, Login",
+      "link": "https://status.openai.com//incidents/01KGJK9Q6PDB3C3VX6MPCY6106"
+    },
+    {
+      "title": "Some ChatGPT users may be experiencing issues with their subscription renewals",
+      "id": "https://status.openai.com//incidents/01KG80XW6H509B6MVRE05W99SF",
+      "updated": "2026-01-31T23:00:45.366Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Login (Operational)</li>\n          </ul>",
+      "affected_products": "Login",
+      "link": "https://status.openai.com//incidents/01KG80XW6H509B6MVRE05W99SF"
+    },
+    {
+      "title": "Some Android users may be experiencing errors when signing up for ChatGPT with Google Authentication",
+      "id": "https://status.openai.com//incidents/01KG8A252RVEHGC7EMP11JY9M8",
+      "updated": "2026-01-31T00:21:35.129Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Login (Operational)</li>\n          </ul>",
+      "affected_products": "Login",
+      "link": "https://status.openai.com//incidents/01KG8A252RVEHGC7EMP11JY9M8"
+    },
+    {
+      "title": "Brief Issue with Image Generation Results",
+      "id": "https://status.openai.com//incidents/01KG13K239MSN2R3S015E2WMY1",
+      "updated": "2026-01-28T02:14:26.374Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Images (Operational)</li>\n<li>Image Generation (Operational)</li>\n<li>Image Generation (Operational)</li>\n          </ul>",
+      "affected_products": "Images, Image Generation, Image Generation",
+      "link": "https://status.openai.com//incidents/01KG13K239MSN2R3S015E2WMY1"
+    },
+    {
+      "title": "Elevated Codex Error Rate",
+      "id": "https://status.openai.com//incidents/01KFZB0A5C1D3TQED136VXFT9W",
+      "updated": "2026-01-27T11:03:26.719Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Codex (Operational)</li>\n          </ul>",
+      "affected_products": "Codex",
+      "link": "https://status.openai.com//incidents/01KFZB0A5C1D3TQED136VXFT9W"
+    },
+    {
+      "title": "ChatGPT availability degraded for free and logged out users ",
+      "id": "https://status.openai.com//incidents/01KFXHMCMQE0EWA7R8RM5F9YW2",
+      "updated": "2026-01-26T17:27:46.607Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Agent (Operational)</li>\n<li>Deep Research (Operational)</li>\n<li>Codex (Operational)</li>\n<li>Conversations (Operational)</li>\n<li>Image Generation (Operational)</li>\n<li>GPTs (Operational)</li>\n<li>Connectors/Apps (Operational)</li>\n<li>ChatGPT Atlas (Operational)</li>\n<li>Login (Operational)</li>\n<li>File uploads (Operational)</li>\n<li>Voice mode (Operational)</li>\n<li>Search (Operational)</li>\n<li>Compliance API (Operational)</li>\n          </ul>",
+      "affected_products": "Agent, Deep Research, Codex, Conversations, Image Generation, GPTs, Connectors/Apps, ChatGPT Atlas, Login, File uploads, Voice mode, Search, Compliance API",
+      "link": "https://status.openai.com//incidents/01KFXHMCMQE0EWA7R8RM5F9YW2"
+    },
+    {
+      "title": "Codex Github Issues",
+      "id": "https://status.openai.com//incidents/01KFK1A9AAJ246K5G966PSQQJK",
+      "updated": "2026-01-22T14:55:44.881Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Codex (Operational)</li>\n          </ul>",
+      "affected_products": "Codex",
+      "link": "https://status.openai.com//incidents/01KFK1A9AAJ246K5G966PSQQJK"
+    },
+    {
+      "title": "Elevated error rates for ChatGPT users",
+      "id": "https://status.openai.com//incidents/01KEWWZ8Y87E1WFFQQJZAM0GMK",
+      "updated": "2026-01-14T01:03:43.259Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Conversations (Operational)</li>\n          </ul>",
+      "affected_products": "Conversations",
+      "link": "https://status.openai.com//incidents/01KEWWZ8Y87E1WFFQQJZAM0GMK"
+    },
+    {
+      "title": "Connectors/Apps unselectable in ChatGPT Input Menu",
+      "id": "https://status.openai.com//incidents/01KESV314P64MK8XSV6Q5DCDJ2",
+      "updated": "2026-01-12T19:45:05.330Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>Connectors/Apps are again selectable in the ChatGPT Input Menu.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Connectors/Apps (Operational)</li>\n          </ul>",
+      "affected_products": "Connectors/Apps",
+      "link": "https://status.openai.com//incidents/01KESV314P64MK8XSV6Q5DCDJ2"
+    },
+    {
+      "title": "Increased error rate for ChatGPT and API for prompts with images",
+      "id": "https://status.openai.com//incidents/01KEFMJWBHC4JBGJWMXNQTSTH6",
+      "updated": "2026-01-08T21:12:00.000Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>ChatGPT and API functionality should now be fully restored.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Conversations (Operational)</li>\n<li>Chat Completions (Operational)</li>\n<li>Responses (Operational)</li>\n          </ul>",
+      "affected_products": "Conversations, Chat Completions, Responses",
+      "link": "https://status.openai.com//incidents/01KEFMJWBHC4JBGJWMXNQTSTH6"
+    },
+    {
+      "title": "High error rate for Dall-e",
+      "id": "https://status.openai.com//incidents/01KEDRBQ2A3Y9JJ7G3F3YM4KT3",
+      "updated": "2026-01-08T02:45:00.000Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Images (Operational)</li>\n          </ul>",
+      "affected_products": "Images",
+      "link": "https://status.openai.com//incidents/01KEDRBQ2A3Y9JJ7G3F3YM4KT3"
+    },
+    {
+      "title": "Some Codex cloud tasks are failing",
+      "id": "https://status.openai.com//incidents/01KEDP2078ND35EQG75BVDZE5E",
+      "updated": "2026-01-08T02:30:50.869Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Codex (Operational)</li>\n          </ul>",
+      "affected_products": "Codex",
+      "link": "https://status.openai.com//incidents/01KEDP2078ND35EQG75BVDZE5E"
+    },
+    {
+      "title": "Elevated error rates for Responses API",
+      "id": "https://status.openai.com//incidents/01KEDB9WGPMX6HK8X629AFM907",
+      "updated": "2026-01-07T23:53:27.155Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Responses (Operational)</li>\n          </ul>",
+      "affected_products": "Responses",
+      "link": "https://status.openai.com//incidents/01KEDB9WGPMX6HK8X629AFM907"
+    },
+    {
+      "title": "ChatGPT issues while retrieving workspace members",
+      "id": "https://status.openai.com//incidents/01KEACZ6R02744RQKCMSK1ZG54",
+      "updated": "2026-01-06T21:00:00.000Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Login (Operational)</li>\n<li>File uploads (Operational)</li>\n<li>Voice mode (Operational)</li>\n<li>Search (Operational)</li>\n<li>Conversations (Operational)</li>\n<li>GPTs (Operational)</li>\n<li>Agent (Operational)</li>\n<li>ChatGPT Atlas (Operational)</li>\n<li>Compliance API (Operational)</li>\n<li>Image Generation (Operational)</li>\n<li>Deep Research (Operational)</li>\n<li>Codex (Operational)</li>\n<li>Connectors/Apps (Operational)</li>\n          </ul>",
+      "affected_products": "Login, File uploads, Voice mode, Search, Conversations, GPTs, Agent, ChatGPT Atlas, Compliance API, Image Generation, Deep Research, Codex, Connectors/Apps",
+      "link": "https://status.openai.com//incidents/01KEACZ6R02744RQKCMSK1ZG54"
+    },
+    {
+      "title": "GPT-5.1 Codex Max Elevated Error Rate",
+      "id": "https://status.openai.com//incidents/01KE98V1TQRRQC8T1VAHH18NDC",
+      "updated": "2026-01-06T09:56:06.779Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Responses (Operational)</li>\n          </ul>",
+      "affected_products": "Responses",
+      "link": "https://status.openai.com//incidents/01KE98V1TQRRQC8T1VAHH18NDC"
+    },
+    {
+      "title": "Some User May Experience Issues Loading Conversation History and Downloading Files from Custom GPTs",
+      "id": "https://status.openai.com//incidents/01KD9TAC2AVM41E7FSGE3X0B9J",
+      "updated": "2025-12-25T09:41:27.379Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Conversations (Operational)</li>\n<li>GPTs (Operational)</li>\n          </ul>",
+      "affected_products": "Conversations, GPTs",
+      "link": "https://status.openai.com//incidents/01KD9TAC2AVM41E7FSGE3X0B9J"
+    },
+    {
+      "title": "Some Android users are experiencing elevated errors while using ChatGPT.",
+      "id": "https://status.openai.com//incidents/01KD19S888P8SGB2TFB82DWCW8",
+      "updated": "2025-12-21T21:33:27.091Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Voice mode (Operational)</li>\n<li>Compliance API (Operational)</li>\n<li>GPTs (Operational)</li>\n<li>Agent (Operational)</li>\n<li>Deep Research (Operational)</li>\n<li>Codex (Operational)</li>\n<li>Search (Operational)</li>\n<li>Conversations (Operational)</li>\n<li>Image Generation (Operational)</li>\n<li>Connectors/Apps (Operational)</li>\n<li>ChatGPT Atlas (Operational)</li>\n<li>Login (Operational)</li>\n<li>File uploads (Operational)</li>\n          </ul>",
+      "affected_products": "Voice mode, Compliance API, GPTs, Agent, Deep Research, Codex, Search, Conversations, Image Generation, Connectors/Apps, ChatGPT Atlas, Login, File uploads",
+      "link": "https://status.openai.com//incidents/01KD19S888P8SGB2TFB82DWCW8"
+    },
+    {
+      "title": "Increased error rates for Sora API",
+      "id": "https://status.openai.com//incidents/01KCTM1YZ1AW72M9JVW48TNJES",
+      "updated": "2025-12-19T06:58:21.478Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Sora (Operational)</li>\n          </ul>",
+      "affected_products": "Sora",
+      "link": "https://status.openai.com//incidents/01KCTM1YZ1AW72M9JVW48TNJES"
+    },
+    {
+      "title": "Degraded latency and increased error rates for Sora API",
+      "id": "https://status.openai.com//incidents/01KCT3221DKSNWZ6QABP6V2ZE6",
+      "updated": "2025-12-19T01:25:31.689Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Sora (Operational)</li>\n          </ul>",
+      "affected_products": "Sora",
+      "link": "https://status.openai.com//incidents/01KCT3221DKSNWZ6QABP6V2ZE6"
+    },
+    {
+      "title": "ChatGPT intermittently not loading successfully after SSO authentication",
+      "id": "https://status.openai.com//incidents/01KCQ4D84M0KCBPNCENAV6B8GZ",
+      "updated": "2025-12-18T22:46:43.224Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Login (Operational)</li>\n          </ul>",
+      "affected_products": "Login",
+      "link": "https://status.openai.com//incidents/01KCQ4D84M0KCBPNCENAV6B8GZ"
+    },
+    {
+      "title": "Unable to Login on Sora Web",
+      "id": "https://status.openai.com//incidents/01KCSQV59E8XZETJ89JTXME2AZ",
+      "updated": "2025-12-18T22:34:58.832Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered. Please try logging in again.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Login (Operational)</li>\n          </ul>",
+      "affected_products": "Login",
+      "link": "https://status.openai.com//incidents/01KCSQV59E8XZETJ89JTXME2AZ"
+    },
+    {
+      "title": "Finetuning jobs are intermittently failing",
+      "id": "https://status.openai.com//incidents/01KCQ5FA8SEDPNZSZEH27V2H5X",
+      "updated": "2025-12-18T09:29:21.247Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Fine-tuning (Operational)</li>\n          </ul>",
+      "affected_products": "Fine-tuning",
+      "link": "https://status.openai.com//incidents/01KCQ5FA8SEDPNZSZEH27V2H5X"
+    },
+    {
+      "title": "Codex & Responses API Experiencing Elevated Errors",
+      "id": "https://status.openai.com//incidents/01KCM7PAMQMCM8KAB6ZCWPKNK1",
+      "updated": "2025-12-17T04:12:31.713Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Codex (Operational)</li>\n<li>Responses (Operational)</li>\n          </ul>",
+      "affected_products": "Codex, Responses",
+      "link": "https://status.openai.com//incidents/01KCM7PAMQMCM8KAB6ZCWPKNK1"
+    },
+    {
+      "title": "High Error Rate in Image API",
+      "id": "https://status.openai.com//incidents/01KCJNVGXP42TJC4GXA17GMGXY",
+      "updated": "2025-12-16T05:23:17.701Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Images (Operational)</li>\n          </ul>",
+      "affected_products": "Images",
+      "link": "https://status.openai.com//incidents/01KCJNVGXP42TJC4GXA17GMGXY"
+    },
+    {
+      "title": "ChatGPT connectors have disconnected unexpectedly",
+      "id": "https://status.openai.com//incidents/01KC2MV5CHD4DX8A76FT4QEZEV",
+      "updated": "2025-12-12T23:11:55.254Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>The issue is now resolved. For the vast majority of affected connectors have been reconnected successfully. For a small fraction of users, manually reconnecting connectors will be required.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Connectors/Apps (Operational)</li>\n          </ul>",
+      "affected_products": "Connectors/Apps",
+      "link": "https://status.openai.com//incidents/01KC2MV5CHD4DX8A76FT4QEZEV"
+    },
+    {
+      "title": "Github Connector Errors for ChatGPT Web and Codex",
+      "id": "https://status.openai.com//incidents/01KC6WSFM4ECT1Y5XBPF2AMXV9",
+      "updated": "2025-12-12T19:52:11.286Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>The affected Github connectors should now be fully restored. Users should be able to use Codex (including code reviews) and ChatGPT with the Github connector without issue.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Codex (Operational)</li>\n<li>Connectors/Apps (Operational)</li>\n          </ul>",
+      "affected_products": "Codex, Connectors/Apps",
+      "link": "https://status.openai.com//incidents/01KC6WSFM4ECT1Y5XBPF2AMXV9"
+    },
+    {
+      "title": "Elevated error rate for 5.2 Auto and 5.2 Instant",
+      "id": "https://status.openai.com//incidents/01KC7JXZX3G02HQVS9AHYT86J8",
+      "updated": "2025-12-11T23:11:30.712Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>The issue has been resolved.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Conversations (Operational)</li>\n          </ul>",
+      "affected_products": "Conversations",
+      "link": "https://status.openai.com//incidents/01KC7JXZX3G02HQVS9AHYT86J8"
+    },
+    {
+      "title": "Increased Errors On Android Devices",
+      "id": "https://status.openai.com//incidents/01KC56SP6M152HGWAF6EAFQR2E",
+      "updated": "2025-12-10T23:27:08.682Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Compliance API (Operational)</li>\n<li>GPTs (Operational)</li>\n<li>Agent (Operational)</li>\n<li>Deep Research (Operational)</li>\n<li>Login (Operational)</li>\n<li>Image Generation (Operational)</li>\n<li>Codex (Operational)</li>\n<li>Connectors/Apps (Operational)</li>\n<li>ChatGPT Atlas (Operational)</li>\n<li>File uploads (Operational)</li>\n<li>Voice mode (Operational)</li>\n<li>Search (Operational)</li>\n<li>Conversations (Operational)</li>\n          </ul>",
+      "affected_products": "Compliance API, GPTs, Agent, Deep Research, Login, Image Generation, Codex, Connectors/Apps, ChatGPT Atlas, File uploads, Voice mode, Search, Conversations",
+      "link": "https://status.openai.com//incidents/01KC56SP6M152HGWAF6EAFQR2E"
+    },
+    {
+      "title": "Issues related to Codex Web, Code Reviews",
+      "id": "https://status.openai.com//incidents/01KC2CJTQMDW8ZX3S4S4Q8PPNQ",
+      "updated": "2025-12-09T21:21:03.412Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Codex (Operational)</li>\n          </ul>",
+      "affected_products": "Codex",
+      "link": "https://status.openai.com//incidents/01KC2CJTQMDW8ZX3S4S4Q8PPNQ"
+    },
+    {
+      "title": "ChatGPT advanced voice mode issues",
+      "id": "https://status.openai.com//incidents/01KC29PD396379J8W4GRZ3F185",
+      "updated": "2025-12-09T20:09:59.253Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Voice mode (Operational)</li>\n          </ul>",
+      "affected_products": "Voice mode",
+      "link": "https://status.openai.com//incidents/01KC29PD396379J8W4GRZ3F185"
+    },
+    {
+      "title": "Github Authentication errors with Codex Web",
+      "id": "https://status.openai.com//incidents/01KBZQFTJVFKP90HA3QJ7Q3WBY",
+      "updated": "2025-12-09T05:55:32.235Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Codex (Operational)</li>\n          </ul>",
+      "affected_products": "Codex",
+      "link": "https://status.openai.com//incidents/01KBZQFTJVFKP90HA3QJ7Q3WBY"
+    },
+    {
+      "title": "ChatGPT Slack Connector cannot be installed",
+      "id": "https://status.openai.com//incidents/01KBP2P87WZ8SS9KWJ8YBWYZAG",
+      "updated": "2025-12-05T04:26:19.083Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Connectors/Apps (Operational)</li>\n          </ul>",
+      "affected_products": "Connectors/Apps",
+      "link": "https://status.openai.com//incidents/01KBP2P87WZ8SS9KWJ8YBWYZAG"
+    },
+    {
+      "title": "CustomGPT Allow/Deny button not appeared",
+      "id": "https://status.openai.com//incidents/01KBP4P84R3ZVWYDG6DNY7MHYA",
+      "updated": "2025-12-05T04:23:59.387Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>GPTs (Operational)</li>\n          </ul>",
+      "affected_products": "GPTs",
+      "link": "https://status.openai.com//incidents/01KBP4P84R3ZVWYDG6DNY7MHYA"
+    },
+    {
+      "title": "ChatGPT Conversation Errors for Business and Enterprise",
+      "id": "https://status.openai.com//incidents/01KBHVXKVF77A6CB8CX96BY4R6",
+      "updated": "2025-12-03T10:53:43.339Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Conversations (Operational)</li>\n          </ul>",
+      "affected_products": "Conversations",
+      "link": "https://status.openai.com//incidents/01KBHVXKVF77A6CB8CX96BY4R6"
+    },
+    {
+      "title": "Increased errors when creating new Codex tasks",
+      "id": "https://status.openai.com//incidents/01KBGV0B1KYJAGHRD705NWNZXE",
+      "updated": "2025-12-03T01:46:36.823Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Codex (Operational)</li>\n          </ul>",
+      "affected_products": "Codex",
+      "link": "https://status.openai.com//incidents/01KBGV0B1KYJAGHRD705NWNZXE"
+    },
+    {
+      "title": "Increased ChatGPT error rates",
+      "id": "https://status.openai.com//incidents/01KBG9DPEC7H4AP2ZGEFA16D6N",
+      "updated": "2025-12-02T20:12:00.000Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Conversations (Operational)</li>\n          </ul>",
+      "affected_products": "Conversations",
+      "link": "https://status.openai.com//incidents/01KBG9DPEC7H4AP2ZGEFA16D6N"
+    },
+    {
+      "title": "Users would have experienced various conversation errors and connectivity issues",
+      "id": "https://status.openai.com//incidents/01KBDM937GP2XEYT7EQHWNHZZR",
+      "updated": "2025-12-01T19:00:53.083Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Conversations (Operational)</li>\n          </ul>",
+      "affected_products": "Conversations",
+      "link": "https://status.openai.com//incidents/01KBDM937GP2XEYT7EQHWNHZZR"
+    },
+    {
+      "title": "Elevated errors for ChatGPT",
+      "id": "https://status.openai.com//incidents/01KB15JTJK8W2PQXV5F4XJ36XM",
+      "updated": "2025-11-26T23:20:11.053Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Conversations (Operational)</li>\n          </ul>",
+      "affected_products": "Conversations",
+      "link": "https://status.openai.com//incidents/01KB15JTJK8W2PQXV5F4XJ36XM"
+    },
+    {
+      "title": "ChatGPT users on web are unable to delete conversations",
+      "id": "https://status.openai.com//incidents/01KB0K9TRYPCZ71J2PRSAXR1G2",
+      "updated": "2025-11-26T21:31:38.752Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Conversations (Operational)</li>\n          </ul>",
+      "affected_products": "Conversations",
+      "link": "https://status.openai.com//incidents/01KB0K9TRYPCZ71J2PRSAXR1G2"
+    },
+    {
+      "title": "Increased ChatGPT errors for some users",
+      "id": "https://status.openai.com//incidents/01KAYQJW0EBMW9MYYBX2WK4TP9",
+      "updated": "2025-11-26T03:06:07.547Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Compliance API (Operational)</li>\n<li>Agent (Operational)</li>\n<li>Connectors/Apps (Operational)</li>\n<li>ChatGPT Atlas (Operational)</li>\n<li>File uploads (Operational)</li>\n<li>Conversations (Operational)</li>\n<li>Image Generation (Operational)</li>\n<li>GPTs (Operational)</li>\n<li>Deep Research (Operational)</li>\n<li>Codex (Operational)</li>\n<li>Login (Operational)</li>\n<li>Voice mode (Operational)</li>\n<li>Search (Operational)</li>\n          </ul>",
+      "affected_products": "Compliance API, Agent, Connectors/Apps, ChatGPT Atlas, File uploads, Conversations, Image Generation, GPTs, Deep Research, Codex, Login, Voice mode, Search",
+      "link": "https://status.openai.com//incidents/01KAYQJW0EBMW9MYYBX2WK4TP9"
+    },
+    {
+      "title": "ImageGen issues for some ChatGPT Workspaces with Non-US Data Residency",
+      "id": "https://status.openai.com//incidents/01KAY8HGFQN126T83Q8ES0F4HN",
+      "updated": "2025-11-25T22:37:35.313Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>Issue has been resolved - ChatGPT Workspaces with Non-US Data Residency should no longer be experiencing issues with ImageGen.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Image Generation (Operational)</li>\n          </ul>",
+      "affected_products": "Image Generation",
+      "link": "https://status.openai.com//incidents/01KAY8HGFQN126T83Q8ES0F4HN"
+    },
+    {
+      "title": "Increased ChatGPT errors for EU, South America, and East US regions",
+      "id": "https://status.openai.com//incidents/01KAYA3GKDBP7FES5BB7ANZDV7",
+      "updated": "2025-11-25T21:14:16.302Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>Issue has been resolved. Users in the EU, South America, and East US regions should no longer see increased ChatGPT error rates.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>File uploads (Operational)</li>\n<li>Compliance API (Operational)</li>\n<li>Image Generation (Operational)</li>\n<li>GPTs (Operational)</li>\n<li>Deep Research (Operational)</li>\n<li>Voice mode (Operational)</li>\n<li>Search (Operational)</li>\n<li>Conversations (Operational)</li>\n<li>Agent (Operational)</li>\n<li>Codex (Operational)</li>\n<li>Connectors/Apps (Operational)</li>\n<li>ChatGPT Atlas (Operational)</li>\n<li>Login (Operational)</li>\n          </ul>",
+      "affected_products": "File uploads, Compliance API, Image Generation, GPTs, Deep Research, Voice mode, Search, Conversations, Agent, Codex, Connectors/Apps, ChatGPT Atlas, Login",
+      "link": "https://status.openai.com//incidents/01KAYA3GKDBP7FES5BB7ANZDV7"
+    },
+    {
+      "title": "Elevated Errors on Codex",
+      "id": "https://status.openai.com//incidents/01KAPG4EE5JWEV04TPZ2SNNK8X",
+      "updated": "2025-11-23T06:55:20.294Z",
+      "summary": "<b>Status: Resolved</b><br/><br/>All impacted services have now fully recovered.<br/><br/><b>Affected components</b>\n          <ul>\n          <li>Codex (Operational)</li>\n          </ul>",
+      "affected_products": "Codex",
+      "link": "https://status.openai.com//incidents/01KAPG4EE5JWEV04TPZ2SNNK8X"
+    }
+  ]
+}

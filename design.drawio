@@ -1,0 +1,348 @@
+<mxfile host="app.diagrams.net" modified="2026-02-20" version="1.0.0" type="device">
+  <diagram name="Polling Flow" id="polling_flow">
+    <mxGraphModel dx="1000" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="800" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <!-- Title -->
+        <mxCell id="title" value="OpenAI Status Feed Polling Flowchart" style="text;html=1;fontSize=18;fontStyle=1;align=center;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="350" y="20" width="500" height="30" as="geometry"/>
+        </mxCell>
+        <!-- Start -->
+        <mxCell id="start" value="APScheduler Runs&#xa;poll_feed() every 30s" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4a235a;strokeColor=#9673a6;fontSize=11;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="400" y="70" width="200" height="60" as="geometry"/>
+        </mxCell>
+        <!-- Load State -->
+        <mxCell id="load_state" value="Load Previous State&#xa;(feed_state.json)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#455a64;strokeColor=#1c2331;fontSize=10;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="400" y="160" width="200" height="60" as="geometry"/>
+        </mxCell>
+        <!-- HTTP Request -->
+        <mxCell id="http_req" value="HTTP GET&#xa;https://status.openai.com/feed.atom" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#455a64;strokeColor=#1c2331;fontSize=10;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="400" y="250" width="200" height="60" as="geometry"/>
+        </mxCell>
+        <!-- Parse XML -->
+        <mxCell id="parse_xml" value="Parse XML Response&#xa;Extract Root &lt;updated&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#455a64;strokeColor=#1c2331;fontSize=10;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="400" y="340" width="200" height="60" as="geometry"/>
+        </mxCell>
+        <!-- Pre-Check Decision -->
+        <mxCell id="decision_precheck" value="Feed Updated ==&#xa;State Updated?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#f57f17;strokeColor=#bf5f00;fontSize=10;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="420" y="440" width="160" height="100" as="geometry"/>
+        </mxCell>
+        <!-- Exit Path -->
+        <mxCell id="exit_early" value="EXIT EARLY&#xa;No Changes&#xa;(~100ms)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c62828;strokeColor=#7d1f1f;fontSize=10;fontStyle=1;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="150" y="460" width="140" height="60" as="geometry"/>
+        </mxCell>
+        <!-- Continue Path -->
+        <mxCell id="continue" value="Continue Processing" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#455a64;strokeColor=#1c2331;fontSize=10;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="650" y="460" width="140" height="60" as="geometry"/>
+        </mxCell>
+        <!-- Extract Entries -->
+        <mxCell id="extract_entries" value="Extract All Entries&#xa;from Feed (61 entries)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#455a64;strokeColor=#1c2331;fontSize=10;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="650" y="560" width="140" height="60" as="geometry"/>
+        </mxCell>
+        <!-- Load Old Entries -->
+        <mxCell id="load_old" value="Load Old Entries&#xa;(feed_data.json)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#455a64;strokeColor=#1c2331;fontSize=10;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="650" y="660" width="140" height="60" as="geometry"/>
+        </mxCell>
+        <!-- Detect Changes -->
+        <mxCell id="detect_changes" value="Detect Changes:&#xa;New vs Updated&#xa;Entry Comparison" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#455a64;strokeColor=#1c2331;fontSize=10;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="650" y="760" width="140" height="70" as="geometry"/>
+        </mxCell>
+        <!-- Display Decision -->
+        <mxCell id="display_decision" value="Changes&#xa;Found?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#f57f17;strokeColor=#bf5f00;fontSize=10;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="670" y="870" width="100" height="100" as="geometry"/>
+        </mxCell>
+        <!-- Display Output -->
+        <mxCell id="display" value="Display to Terminal&#xa;(Table Format)&#xa;Title | Updated | Summary" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#455a64;strokeColor=#1c2331;fontSize=9;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="650" y="1010" width="140" height="80" as="geometry"/>
+        </mxCell>
+        <!-- Save Files -->
+        <mxCell id="save_files" value="Save State Files:&#xa;feed_state.json&#xa;feed_data.json&#xa;feed_updates.json" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#455a64;strokeColor=#1c2331;fontSize=9;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="650" y="1120" width="140" height="80" as="geometry"/>
+        </mxCell>
+        <!-- End -->
+        <mxCell id="end" value="Schedule Next Poll&#xa;in 30 seconds" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4a235a;strokeColor=#9673a6;fontSize=10;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="650" y="1240" width="140" height="60" as="geometry"/>
+        </mxCell>
+        <!-- No Changes Path -->
+        <mxCell id="no_changes" value="No Changes" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#c62828;strokeColor=#7d1f1f;fontSize=9;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="500" y="1020" width="100" height="40" as="geometry"/>
+        </mxCell>
+        <!-- Arrows -->
+        <mxCell id="arrow1" edge="1" parent="1" source="start" target="load_state">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="arrow2" edge="1" parent="1" source="load_state" target="http_req">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="arrow3" edge="1" parent="1" source="http_req" target="parse_xml">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="arrow4" edge="1" parent="1" source="parse_xml" target="decision_precheck">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="arrow5" edge="1" parent="1" source="decision_precheck" target="exit_early">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="sourcePoint" x="420" y="490"/>
+            <mxPoint as="targetPoint" x="290" y="490"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_yes" value="YES" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=9;" vertex="1" connectable="0" parent="arrow5">
+          <mxGeometry x="-20" y="-10" as="geometry"/>
+        </mxCell>
+        <mxCell id="arrow6" edge="1" parent="1" source="decision_precheck" target="continue">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="sourcePoint" x="580" y="490"/>
+            <mxPoint as="targetPoint" x="650" y="490"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_no" value="NO" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=9;" vertex="1" connectable="0" parent="arrow6">
+          <mxGeometry x="20" y="-10" as="geometry"/>
+        </mxCell>
+        <mxCell id="arrow7" edge="1" parent="1" source="continue" target="extract_entries">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="arrow8" edge="1" parent="1" source="extract_entries" target="load_old">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="arrow9" edge="1" parent="1" source="load_old" target="detect_changes">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="arrow10" edge="1" parent="1" source="detect_changes" target="display_decision">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="arrow11" edge="1" parent="1" source="display_decision" target="display">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="sourcePoint" x="720" y="970"/>
+            <mxPoint as="targetPoint" x="720" y="1010"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_yes2" value="YES" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=9;" vertex="1" connectable="0" parent="arrow11">
+          <mxGeometry x="20" y="-5" as="geometry"/>
+        </mxCell>
+        <mxCell id="arrow12" edge="1" parent="1" source="display_decision" target="no_changes">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="sourcePoint" x="670" y="920"/>
+            <mxPoint as="targetPoint" x="550" y="1040"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_no2" value="NO" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=9;" vertex="1" connectable="0" parent="arrow12">
+          <mxGeometry x="-20" y="-5" as="geometry"/>
+        </mxCell>
+        <mxCell id="arrow13" edge="1" parent="1" source="display" target="save_files">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="arrow14" edge="1" parent="1" source="no_changes" target="save_files">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="sourcePoint" x="550" y="1040"/>
+            <mxPoint as="targetPoint" x="650" y="1160"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow15" edge="1" parent="1" source="save_files" target="end">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Change Detection" id="change_detection">
+    <mxGraphModel dx="1000" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="600" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <!-- Title -->
+        <mxCell id="title2" value="Entry-Level Change Detection Logic" style="text;html=1;fontSize=16;fontStyle=1;align=center;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="300" y="10" width="600" height="30" as="geometry"/>
+        </mxCell>
+        <!-- Old Entries -->
+        <mxCell id="old_entries" value="OLD ENTRIES MAP&#xa;{A: T1, B: T1, C: T1}" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0277bd;strokeColor=#004c7a;fontSize=10;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="50" y="70" width="150" height="70" as="geometry"/>
+        </mxCell>
+        <!-- New Entries -->
+        <mxCell id="new_entries" value="NEW ENTRIES&#xa;[A: T1, B: T2, C: T1, D: T3]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#512da8;strokeColor=#38006b;fontSize=10;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="300" y="70" width="150" height="70" as="geometry"/>
+        </mxCell>
+        <!-- Processing Logic -->
+        <mxCell id="logic" value="FOR EACH NEW ENTRY" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f57f17;strokeColor=#bf5f00;fontSize=11;fontStyle=1;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="200" y="180" width="250" height="40" as="geometry"/>
+        </mxCell>
+        <!-- Entry A -->
+        <mxCell id="entry_a_check" value="Entry A: ID in old?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#2e7d32;strokeColor=#1b5e20;fontSize=9;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="20" y="270" width="100" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="entry_a_result" value="YES - Check Timestamp&#xa;T1 == T1? ✓ SAME&#xa;→ SKIP (Unchanged)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#388e3c;strokeColor=#1b5e20;fontSize=8;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="20" y="390" width="100" height="70" as="geometry"/>
+        </mxCell>
+        <!-- Entry B -->
+        <mxCell id="entry_b_check" value="Entry B: ID in old?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ef6c00;strokeColor=#a04000;fontSize=9;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="160" y="270" width="100" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="entry_b_result" value="YES - Check Timestamp&#xa;T2 != T1? ✗ DIFF&#xa;→ UPDATED ✓" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f57f17;strokeColor=#bf5f00;fontSize=8;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="160" y="390" width="100" height="70" as="geometry"/>
+        </mxCell>
+        <!-- Entry C -->
+        <mxCell id="entry_c_check" value="Entry C: ID in old?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#2e7d32;strokeColor=#1b5e20;fontSize=9;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="300" y="270" width="100" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="entry_c_result" value="YES - Check Timestamp&#xa;T1 == T1? ✓ SAME&#xa;→ SKIP (Unchanged)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#388e3c;strokeColor=#1b5e20;fontSize=8;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="300" y="390" width="100" height="70" as="geometry"/>
+        </mxCell>
+        <!-- Entry D -->
+        <mxCell id="entry_d_check" value="Entry D: ID in old?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#0277bd;strokeColor=#004c7a;fontSize=9;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="440" y="270" width="100" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="entry_d_result" value="NO&#xa;→ NEW ENTRY ✓&#xa;(Add to new_list)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0d47a1;strokeColor=#051c7d;fontSize=8;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="440" y="390" width="100" height="70" as="geometry"/>
+        </mxCell>
+        <!-- Result Summary -->
+        <mxCell id="summary" value="RESULT SUMMARY" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#558b2f;strokeColor=#33601f;fontSize=11;fontStyle=1;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="150" y="510" width="300" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="summary_content" value="✓ new_entries = [D]          Count: 1&#xa;✓ updated_entries = [B]      Count: 1&#xa;✗ unchanged = [A, C]         Skipped&#xa;&#xa;→ Display 2 entries to user" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#7cb342;strokeColor=#33601f;fontSize=8;align=left;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="150" y="550" width="300" height="90" as="geometry"/>
+        </mxCell>
+        <!-- Arrows -->
+        <mxCell id="arr_old" edge="1" parent="1" source="old_entries" target="logic">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="arr_new" edge="1" parent="1" source="new_entries" target="logic">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="arr_a" edge="1" parent="1" source="logic" target="entry_a_check">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="arr_b" edge="1" parent="1" source="logic" target="entry_b_check">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="arr_c" edge="1" parent="1" source="logic" target="entry_c_check">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="arr_d" edge="1" parent="1" source="logic" target="entry_d_check">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="arr_a_res" edge="1" parent="1" source="entry_a_check" target="entry_a_result">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="arr_b_res" edge="1" parent="1" source="entry_b_check" target="entry_b_result">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="arr_c_res" edge="1" parent="1" source="entry_c_check" target="entry_c_result">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="arr_d_res" edge="1" parent="1" source="entry_d_check" target="entry_d_result">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="arr_summary" edge="1" parent="1" source="entry_a_result" target="summary">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="arr_summary2" edge="1" parent="1" source="entry_b_result" target="summary">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="arr_summary3" edge="1" parent="1" source="entry_c_result" target="summary">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="arr_summary4" edge="1" parent="1" source="entry_d_result" target="summary">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="arr_content" edge="1" parent="1" source="summary" target="summary_content">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="State Timeline" id="state_timeline">
+    <mxGraphModel dx="1000" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="500" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <!-- Title -->
+        <mxCell id="title3" value="Three-Poll Cycle Timeline: Feed State Changes" style="text;html=1;fontSize=14;fontStyle=1;align=center;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="400" y="10" width="600" height="25" as="geometry"/>
+        </mxCell>
+        <!-- Timeline Line -->
+        <mxCell id="timeline" value="" style="line;strokeWidth=2;html=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="100" width="1300" height="1" as="geometry"/>
+        </mxCell>
+        <!-- Poll 1 -->
+        <mxCell id="poll1_time" value="Poll #1 (T=0s)" style="text;html=1;fontSize=11;fontStyle=1;align=center;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="30" y="115" width="100" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="poll1_state" value="Feed Updated: T0&#xa;Entries: A, B, C" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2e7d32;strokeColor=#1b5e20;fontSize=9;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="20" y="150" width="120" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="poll1_action" value="Pre-check: FAIL&#xa;(first time)&#xa;Process: 61 entries&#xa;Result: NEW ×61" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#388e3c;strokeColor=#1b5e20;fontSize=8;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="20" y="230" width="120" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="poll1_display" value="✓ DISPLAY OUTPUT&#xa;new: 61, upd: 0" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f57f17;strokeColor=#bf5f00;fontSize=8;fontStyle=1;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="20" y="320" width="120" height="50" as="geometry"/>
+        </mxCell>
+        <!-- Arrow to Poll 2 -->
+        <mxCell id="arrow_to_poll2" value="30 seconds" style="text;html=1;fontSize=9;align=center;" vertex="1" parent="1">
+          <mxGeometry x="250" y="80" width="60" height="20" as="geometry"/>
+        </mxCell>
+        <!-- Poll 2 -->
+        <mxCell id="poll2_time" value="Poll #2 (T=30s)" style="text;html=1;fontSize=11;fontStyle=1;align=center;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="220" y="115" width="120" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="poll2_state" value="Feed Updated: T0&#xa;(SAME!)&#xa;Entries: A, B, C" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c62828;strokeColor=#7d1f1f;fontSize=9;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="210" y="150" width="140" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="poll2_action" value="Pre-check: PASS&#xa;EXIT HERE&#xa;~100ms total" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e53935;strokeColor=#7d1f1f;fontSize=8;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="210" y="230" width="140" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="poll2_display" value="✗ NO OUTPUT" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c62828;strokeColor=#7d1f1f;fontSize=8;fontStyle=1;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="210" y="320" width="140" height="50" as="geometry"/>
+        </mxCell>
+        <!-- Arrow to Poll 3 -->
+        <mxCell id="arrow_to_poll3" value="30 seconds" style="text;html=1;fontSize=9;align=center;" vertex="1" parent="1">
+          <mxGeometry x="500" y="80" width="60" height="20" as="geometry"/>
+        </mxCell>
+        <!-- Poll 3 -->
+        <mxCell id="poll3_time" value="Poll #3 (T=60s)" style="text;html=1;fontSize=11;fontStyle=1;align=center;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="450" y="115" width="120" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="poll3_state" value="Feed Updated: T1&#xa;(CHANGED!)&#xa;Entries: A, B', C, D" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0277bd;strokeColor=#004c7a;fontSize=9;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="430" y="150" width="160" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="poll3_action" value="Pre-check: FAIL&#xa;Parse entries&#xa;Compare: B updated,&#xa;D is new" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0d47a1;strokeColor=#051c7d;fontSize=8;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="430" y="230" width="160" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="poll3_display" value="✓ DISPLAY OUTPUT&#xa;new: 1, upd: 1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f57f17;strokeColor=#bf5f00;fontSize=8;fontStyle=1;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="430" y="320" width="160" height="50" as="geometry"/>
+        </mxCell>
+        <!-- Arrow to Poll 4 -->
+        <mxCell id="arrow_to_poll4" value="30 seconds" style="text;html=1;fontSize=9;align=center;" vertex="1" parent="1">
+          <mxGeometry x="750" y="80" width="60" height="20" as="geometry"/>
+        </mxCell>
+        <!-- Poll 4 -->
+        <mxCell id="poll4_time" value="Poll #4 (T=90s)" style="text;html=1;fontSize=11;fontStyle=1;align=center;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="700" y="115" width="120" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="poll4_state" value="Feed Updated: T1&#xa;(SAME!)&#xa;Entries: A, B', C, D" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c62828;strokeColor=#7d1f1f;fontSize=9;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="680" y="150" width="160" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="poll4_action" value="Pre-check: PASS&#xa;EXIT HERE&#xa;~100ms total" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e53935;strokeColor=#7d1f1f;fontSize=8;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="680" y="230" width="160" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="poll4_display" value="✗ NO OUTPUT" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c62828;strokeColor=#7d1f1f;fontSize=8;fontStyle=1;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="680" y="320" width="160" height="50" as="geometry"/>
+        </mxCell>
+        <!-- Legend -->
+        <mxCell id="legend_title" value="Legend:" style="text;html=1;fontSize=10;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="50" y="420" width="50" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="legend_fail" value="Pre-check FAIL (Full processing)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#388e3c;strokeColor=#1b5e20;fontSize=8;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="50" y="450" width="150" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="legend_pass" value="Pre-check PASS (Quick exit ~100ms)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e53935;strokeColor=#7d1f1f;fontSize=8;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="250" y="450" width="160" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="legend_output" value="Output displayed to terminal" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f57f17;strokeColor=#bf5f00;fontSize=8;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="470" y="450" width="140" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="note" value="T0, T1 = Feed root &lt;updated&gt; timestamps | A, B, C, D = Entry IDs | B' = Entry B with new timestamp" style="text;html=1;fontSize=8;align=left;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="50" y="30" width="900" height="35" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
